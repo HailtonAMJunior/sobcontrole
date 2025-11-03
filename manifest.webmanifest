@@ -1,0 +1,21 @@
+{
+  "name": "Jocimara - Sob Controle",
+  "short_name": "Sob Controle",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d81b60",
+  "description": "Controle financeiro offline com lançamentos e cartões.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
